@@ -106,3 +106,12 @@ InitTestScene*.unity*
 # OS junk
 .DS_Store
 Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# OS junk
+.DS_Store
+Thumbs.db
